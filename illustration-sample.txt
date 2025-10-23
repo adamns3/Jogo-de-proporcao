@@ -1,0 +1,1 @@
+Substitua por imagens em assets/ - ex: scale.png, ruler.png, graph.png

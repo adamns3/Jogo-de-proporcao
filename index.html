@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Jogo de Proporção</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="manifest" href="manifest.json">
+</head>
+<body>
+  <main class="wrap">
+    <header class="top">
+      <h1>Jogo de Proporção</h1>
+      <p class="subtitle">36 perguntas — Proporcionalidade entre duas grandezas</p>
+      <div class="controls">
+        <input id="playerName" placeholder="Seu nome" maxlength="24" />
+        <select id="difficulty">
+          <option value="medium" selected>Médio</option>
+          <option value="easy">Fácil</option>
+          <option value="hard">Difícil</option>
+        </select>
+        <button id="startBtn">Iniciar</button>
+        <button id="toggleSound" title="Ligar/Desligar som">🔊</button>
+      </div>
+    </header>
+
+    <section id="quizArea" class="hidden">
+      <div class="card" id="card">
+        <div class="qnum" id="qNum"></div>
+        <div class="front">
+          <div id="question" class="question"></div>
+          <div id="illustration" class="illustration"></div>
+          <div id="choices" class="choices"></div>
+        </div>
+        <div class="back hidden">
+          <div id="result" class="result"></div>
+          <button id="nextBtn">Próxima</button>
+        </div>
+      </div>
+
+      <div class="status">
+        <div id="score">Pontuação: 0</div>
+        <div id="timer">Tempo: 0:00</div>
+      </div>
+    </section>
+
+    <section id="endArea" class="hidden">
+      <h2>Fim do quiz</h2>
+      <p id="finalText"></p>
+      <button id="playAgain">Jogar novamente</button>
+      <h3>Ranking</h3>
+      <ol id="ranking"></ol>
+    </section>
+
+    <canvas id="confettiCanvas" class="confetti"></canvas>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
